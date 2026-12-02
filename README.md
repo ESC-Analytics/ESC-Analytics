@@ -14,8 +14,11 @@
 Data Scientist with 10+ years across the public, retail, health and financial sectors. I take problems end to end: scraping and engineering the data, building and evaluating the model, and packaging the result so someone else can run it and trust it.
 
 - 🎓 **MSc Applied Data Science** (Distinction, 86.5%), Dundalk Institute of Technology
+- 👨‍🏫 **Lecturer in Data Visualisation** at Dundalk Institute of Technology (DkIT)
 - 🤖 Shipped an **LLM text-to-SQL tool** at work: **95% execution accuracy** at under €0.005 per query
-- ⚽ Building **data-driven recruitment models** for football: archetype scoring, clustering and scouting shortlists
+- ⚽ **Freelance football analyst** through ESC Analytics:
+  - **data-led player recruitment**, from archetype scoring and clustering to scouting shortlists
+  - **supporting agents** with player representation and promotion, through data-backed scouting profiles
 - 🛠️ **Python, SQL, R** day to day; **pandas, scikit-learn, LangChain**; **Power BI / Tableau** for delivery
 
 ---
@@ -51,7 +54,7 @@ Data Scientist with 10+ years across the public, retail, health and financial se
 
 ---
 ### Background
-Currently **Data & Analytics Coordinator at Pobal**, delivering analysis and dashboards that inform policy for the Department of Children (DCEDIY). Previously in transformation analytics at **Aer Lingus**, lead analytics at the **HSE**, BI at **BoyleSports**, and systems/team leadership at **Utmost** and **HSBC**, including a Bloomberg ETL remodel that saved ~€100k/year.
+Currently **Data & Analytics Coordinator at Pobal**, delivering analysis and dashboards that inform policy for the Department of Children (DCEDIY). I also lecture in **Data Visualisation at DkIT**. Alongside this, I run **ESC Analytics**, a freelance service offering data-driven player recruitment and helping agents represent and promote their players with data. Previously in transformation analytics at **Aer Lingus**, lead analytics at the **HSE**, BI at **BoyleSports**, and systems/team leadership at **Utmost** and **HSBC**, including a Bloomberg ETL remodel that saved ~€100k/year.
 
 ---
 ### Tech
